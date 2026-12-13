@@ -1,0 +1,5 @@
+@font-face{font-family:"DM Sans";src:url("assets/dm.ttf") format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:"Caslon Display";src:url("assets/caslon.ttf") format("truetype");font-weight:400;font-display:swap}
+:root{--sans:"DM Sans","Helvetica Neue",Arial,sans-serif}
+h2,h3{font-family:"Caslon Display",Georgia,serif}
+.plateimg{background-color:var(--paper)}
